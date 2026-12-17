@@ -1,4 +1,4 @@
 User-agent: *
-Allow: /
+Disallow:
 
-Sitemap: https://hebwil.github.io/willtech-picks/sitemap.xml
+Sitemap: https://hebwil.github.io/sitemap-index.xml
