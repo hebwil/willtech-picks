@@ -12,10 +12,10 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          unzip -l clickbank-loja-restaurada.zip | head -n 300
+          unzip -l clickbank-loja-signalforge-dist.zip | head -n 300
           rm -rf /tmp/extract
           mkdir -p /tmp/extract
-          unzip -q clickbank-loja-restaurada.zip -d /tmp/extract
+          unzip -q clickbank-loja-signalforge-dist.zip -d /tmp/extract
           find /tmp/extract -type f | sort | head -n 300
           INDEX=$(find /tmp/extract -name index.html | awk '{print length, $0}' | sort -n | head -n 1 | cut -d' ' -f2-)
           test -n "$INDEX"
